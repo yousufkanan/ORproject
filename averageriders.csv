@@ -1,0 +1,25 @@
+RIDERSHIP BY HOUR (total for all buses) - Report Type: Ridership Counts by Date and Hour with Summary,,,,,,,,,,,,,,,,,,,
+Last Date Updated:,,"Thu, Mar 6",,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,Current Weekday Shuttle Schedule,7:00 AM,8:00 AM,9:00 AM,10:00 AM,11:00 AM,12:00 PM,1:00 PM,2:00 PM,3:00 PM,4:00 PM,5:00 PM,6:00 PM,7:00 PM,8:00 PM,9:00 PM,10:00 PM,11:00 PM,
+,"Bus 22 (Sue 7a-3p, Cap 32)",,,,,,Break/Fuel,,,,,,,,,,,,<- Shawn and Sue switch shifts every week
+,"Bus 25 (Shawn 7a-4p/Willis 4p-12a, Cap 24)",,,,,Break/Fuel,,,,,,,Break/Fuel,,,,,,
+,"Bus 19 (Tom 11a - 7p, Cap 24)",,,,,,,Break/Fuel,,,,,,,,,,,
+,"Van 20 (Backup, Cap 8)",,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,Suggestion Change to Shuttle Schedule,7:00 AM,8:00 AM,9:00 AM,10:00 AM,11:00 AM,12:00 PM,1:00 PM,2:00 PM,3:00 PM,4:00 PM,5:00 PM,6:00 PM,7:00 PM,8:00 PM,9:00 PM,10:00 PM,11:00 PM,
+,"Bus 22 (Sue 7a-3p, Cap 32)",,,,,,Break/Fuel,,,,,,,,,,,,
+,"Bus 25 (Shawn 7a-4p/Willis 4p-12a, Cap 24)",,,,,Break/Fuel,,,,,,,,Break/Fuel,,,,,
+,"Bus 19 (Tom 8:00a - 3:30p/New PT 3:30p - 8p, Cap 24)",,,,Break/Fuel,,,,,,,,Break/Fuel,,,,,,"<- This switch would be on the half hour, not on the hour. 
+<- Also, switch changes can typically take on average 20 minutes (vehicle check, fueling if needed, checking in with previous driver) so ideally we try to not have two drivers switch at the same time. "
+,"Van 20 (Backup, Cap 8)",,,,,,,,,,,,,,,,,,
+,,,,,,, ,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+"The following data shows the average passangers per trip (assuming 2 buses are out at all times). Assuming traffic is favorable, a bus can do 3 trips (North to North) per hour.",,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+
